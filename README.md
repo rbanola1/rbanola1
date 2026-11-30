@@ -70,7 +70,7 @@ flowchart LR
 ![Six Sigma](https://img.shields.io/badge/Six_Sigma-Green_Belt-2E7D32)
 
 ### 🎓 Background
-MBA, Business Analytics (STEM) · 8+ years across biotech, SaaS, EdTech, healthcare, manufacturing and infrastructure · [HubSpot Revenue Operations certified](https://app.hubspot.com/academy/achievements/fh840wh9/en/1/rishabh-banola/revenue-operations)
+MBA, Business Analytics (STEM), minor in Operations · 8+ years across biotech, SaaS, EdTech, healthcare, manufacturing and infrastructure · [HubSpot Revenue Operations certified](https://app.hubspot.com/academy/achievements/fh840wh9/en/1/rishabh-banola/revenue-operations)
 
 <p align="center"><img src="assets/background-timeline.svg" width="100%" alt="Career timeline 2016 to now"/></p>
 
