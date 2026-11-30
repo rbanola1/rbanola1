@@ -2,9 +2,8 @@
 <p align="center"><b>Revenue Operations · GTM Operations · Six Sigma</b><br/>I run revenue systems like a factory: measure the funnel, remove the defects, control the process.</p>
 
 <p align="center">
-  <a href="https://portfolio-site-mu-tan-44.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-website-2A9D8F?style=for-the-badge" alt="Portfolio website"/></a>
-  <a href="https://www.linkedin.com/in/rishabh-banola/"><img src="https://img.shields.io/badge/LinkedIn-connect-0A66C2?style=for-the-badge" alt="LinkedIn"/></a>
-  <a href="mailto:rbanola1@gmail.com"><img src="https://img.shields.io/badge/Email-rbanola1@gmail.com-555?style=for-the-badge" alt="Email"/></a>
+  <a href="https://portfolio-site-mu-tan-44.vercel.app/"><img src="https://img.shields.io/badge/Website-2A9D8F?style=for-the-badge" alt="Website"/></a>
+  <a href="https://www.linkedin.com/in/rishabh-banola/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <img src="https://img.shields.io/badge/Open_to-RevOps_·_Commercial_Ops_·_GTM-4ADE9B?style=for-the-badge" alt="Open to roles"/>
 </p>
 
@@ -37,6 +36,44 @@
 **[SixSigma_Green_Belt](https://github.com/rbanola1/SixSigma_Green_Belt)** · DMAIC project on US refractory products
 </details>
 
+### 🗺 Experience map
+
+```mermaid
+mindmap
+  root((RevOps & GTM))
+    Revenue Operations
+      CRM architecture
+      Lifecycle and lead scoring
+      Forecasting and sales velocity
+      KPI and BI dashboards
+      Data quality and hygiene
+    GTM Strategy
+      ICP and segmentation
+      Outbound plays and sequences
+      Signals and intent
+      Pricing and positioning
+      Product launches
+    Channel Sales
+      Distributors
+      B2B marketplaces
+      Partner programs
+    Systems Integration
+      HubSpot Sales and Service Hub
+      ERP and accounting sync
+      Ecommerce to fulfilment
+      Support ticket automation
+    Finance and P&L
+      Cash flow projections
+      Demand planning
+      Business cases and ROI
+    Industries
+      Biotech and life sciences
+      SaaS and EdTech
+      Healthcare and medtech
+      Manufacturing
+      Infrastructure
+```
+
 ### 🧭 How the work fits together
 ```mermaid
 flowchart LR
@@ -56,7 +93,11 @@ flowchart LR
 ![Tableau](https://img.shields.io/badge/Tableau-E97627?logo=tableau&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-336791?logo=postgresql&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![R](https://img.shields.io/badge/R-276DC3?logo=r&logoColor=white)
+![Minitab](https://img.shields.io/badge/Minitab-6CB33F)
 ![Alteryx](https://img.shields.io/badge/Alteryx-0078C0)
+![Clay](https://img.shields.io/badge/Clay-1F1F1F)
+![Fishbowl](https://img.shields.io/badge/Fishbowl_ERP-0B5394)
 ![QuickBooks](https://img.shields.io/badge/QuickBooks-2CA01C?logo=quickbooks&logoColor=white)
 ![Notion](https://img.shields.io/badge/Notion-000000?logo=notion&logoColor=white)
 ![Claude + MCP](https://img.shields.io/badge/Claude_+_MCP-D97757?logo=anthropic&logoColor=white)
@@ -74,4 +115,4 @@ timeline
     2024-now : Biotech : RevOps stack, GTM engine, channel build-out
 ```
 
-<p align="center"><sub>Cleveland, OH · Hiring for RevOps, Commercial Ops or GTM? <a href="mailto:rbanola1@gmail.com">Email me</a> and I will reply with the projects closest to your stack.</sub></p>
+<p align="center"><sub>Cleveland, OH · <a href="https://portfolio-site-mu-tan-44.vercel.app/">portfolio-site-mu-tan-44.vercel.app</a> · Hiring for RevOps, Commercial Ops or GTM? <a href="mailto:rbanola1@gmail.com">Email me</a> and I will reply with the projects closest to your stack.</sub></p>
