@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="450" viewBox="0 0 1000 450" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif">
+<defs><radialGradient id="core" cx="50%" cy="40%" r="65%"><stop offset="0%" stop-color="#1F4B5E"/><stop offset="100%" stop-color="#0E2233"/></radialGradient><linearGradient id="axis" x1="0" x2="1"><stop offset="0%" stop-color="#26344F"/><stop offset="100%" stop-color="#4ADE9B"/></linearGradient></defs>
+<rect width="1000" height="450" rx="18" fill="#0B1220"/>
+<line x1="22" y1="84" x2="978" y2="84" stroke="url(#axis)" stroke-width="3" stroke-linecap="round"/>
+<text x="112.8" y="58" text-anchor="middle" font-size="22" font-weight="700" fill="#EEF3FA">2016–17</text>
+<line x1="112.8" y1="84" x2="112.8" y2="116" stroke="#7CB8FF" stroke-width="2" stroke-opacity="0.8"/>
+<circle cx="112.8" cy="84" r="7" fill="#0B1220" stroke="#7CB8FF" stroke-width="3"/>
+<rect x="22.0" y="116" width="181.6" height="312" rx="12" fill="#121C30" stroke="#26344F"/>
+<rect x="22.0" y="116" width="181.6" height="4" rx="2" fill="#7CB8FF"/>
+<text x="36.0" y="154" font-size="18" font-weight="700" fill="#7CB8FF">EdTech SaaS</text>
+<circle cx="39.0" cy="173.5" r="2.8" fill="#7CB8FF"/>
+<text x="50.0" y="179" font-size="16" fill="#EEF3FA">Territory Growth</text>
+<circle cx="39.0" cy="198.5" r="2.8" fill="#7CB8FF"/>
+<text x="50.0" y="204" font-size="16" fill="#EEF3FA">Churn Reduction</text>
+<text x="306.4" y="58" text-anchor="middle" font-size="22" font-weight="700" fill="#EEF3FA">2018–21</text>
+<line x1="306.4" y1="84" x2="306.4" y2="116" stroke="#B9A2FF" stroke-width="2" stroke-opacity="0.8"/>
+<circle cx="306.4" cy="84" r="7" fill="#0B1220" stroke="#B9A2FF" stroke-width="3"/>
+<rect x="215.6" y="116" width="181.6" height="312" rx="12" fill="#121C30" stroke="#26344F"/>
+<rect x="215.6" y="116" width="181.6" height="4" rx="2" fill="#B9A2FF"/>
+<text x="229.6" y="154" font-size="18" font-weight="700" fill="#B9A2FF">Infrastructure</text>
+<text x="229.6" y="180" font-size="18" font-weight="700" fill="#B9A2FF">&amp; SaaS</text>
+<circle cx="232.6" cy="199.5" r="2.8" fill="#B9A2FF"/>
+<text x="243.6" y="205" font-size="16" fill="#EEF3FA">$1.2M P&amp;L</text>
+<circle cx="232.6" cy="224.5" r="2.8" fill="#B9A2FF"/>
+<text x="243.6" y="230" font-size="16" fill="#EEF3FA">40+ Channel</text>
+<text x="243.6" y="252" font-size="16" fill="#EEF3FA">Partners</text>
+<text x="500.0" y="58" text-anchor="middle" font-size="22" font-weight="700" fill="#EEF3FA">2021–22</text>
+<line x1="500.0" y1="84" x2="500.0" y2="116" stroke="#F4A88A" stroke-width="2" stroke-opacity="0.8"/>
+<circle cx="500.0" cy="84" r="7" fill="#0B1220" stroke="#F4A88A" stroke-width="3"/>
+<rect x="409.2" y="116" width="181.6" height="312" rx="12" fill="#121C30" stroke="#26344F"/>
+<rect x="409.2" y="116" width="181.6" height="4" rx="2" fill="#F4A88A"/>
+<text x="423.2" y="154" font-size="18" font-weight="700" fill="#F4A88A">Pharma</text>
+<circle cx="426.2" cy="173.5" r="2.8" fill="#F4A88A"/>
+<text x="437.2" y="179" font-size="16" fill="#EEF3FA">Product Launches</text>
+<circle cx="426.2" cy="198.5" r="2.8" fill="#F4A88A"/>
+<text x="437.2" y="204" font-size="16" fill="#EEF3FA">Forecasting</text>
+<text x="693.5999999999999" y="58" text-anchor="middle" font-size="22" font-weight="700" fill="#EEF3FA">2023–24</text>
+<line x1="693.5999999999999" y1="84" x2="693.5999999999999" y2="116" stroke="#E9C46A" stroke-width="2" stroke-opacity="0.8"/>
+<circle cx="693.5999999999999" cy="84" r="7" fill="#0B1220" stroke="#E9C46A" stroke-width="3"/>
+<rect x="602.8" y="116" width="181.6" height="312" rx="12" fill="#121C30" stroke="#26344F"/>
+<rect x="602.8" y="116" width="181.6" height="4" rx="2" fill="#E9C46A"/>
+<text x="616.8" y="154" font-size="18" font-weight="700" fill="#E9C46A">MBA</text>
+<circle cx="619.8" cy="173.5" r="2.8" fill="#E9C46A"/>
+<text x="630.8" y="179" font-size="16" fill="#EEF3FA">Major: Business</text>
+<text x="630.8" y="201" font-size="16" fill="#EEF3FA">Analytics</text>
+<circle cx="619.8" cy="220.5" r="2.8" fill="#E9C46A"/>
+<text x="630.8" y="226" font-size="16" fill="#EEF3FA">Minor: Operations</text>
+<text x="616.8" y="256" font-size="12.5" font-weight="700" letter-spacing="1.4" fill="#AEBBD0">INTERNSHIPS</text>
+<circle cx="619.8" cy="275.5" r="2.8" fill="#E9C46A"/>
+<text x="630.8" y="281" font-size="16" fill="#EEF3FA">Power BI</text>
+<circle cx="619.8" cy="300.5" r="2.8" fill="#E9C46A"/>
+<text x="630.8" y="306" font-size="16" fill="#EEF3FA">ETL Tools</text>
+<circle cx="619.8" cy="325.5" r="2.8" fill="#E9C46A"/>
+<text x="630.8" y="331" font-size="16" fill="#EEF3FA">Forecasting</text>
+<circle cx="619.8" cy="350.5" r="2.8" fill="#E9C46A"/>
+<text x="630.8" y="356" font-size="16" fill="#EEF3FA">Project Management</text>
+<circle cx="619.8" cy="375.5" r="2.8" fill="#E9C46A"/>
+<text x="630.8" y="381" font-size="16" fill="#EEF3FA">Six Sigma</text>
+<circle cx="619.8" cy="400.5" r="2.8" fill="#E9C46A"/>
+<text x="630.8" y="406" font-size="16" fill="#EEF3FA">CRM Management</text>
+<text x="887.1999999999999" y="58" text-anchor="middle" font-size="22" font-weight="700" fill="#EEF3FA">2024–Now</text>
+<line x1="887.1999999999999" y1="84" x2="887.1999999999999" y2="116" stroke="#4ADE9B" stroke-width="2" stroke-opacity="0.8"/>
+<circle cx="887.1999999999999" cy="84" r="13" fill="#4ADE9B" fill-opacity="0.18"/>
+<circle cx="887.1999999999999" cy="84" r="7" fill="#0B1220" stroke="#4ADE9B" stroke-width="3"/>
+<rect x="796.4" y="116" width="181.6" height="312" rx="12" fill="#121C30" stroke="#4ADE9B"/>
+<rect x="796.4" y="116" width="181.6" height="4" rx="2" fill="#4ADE9B"/>
+<text x="810.4" y="154" font-size="18" font-weight="700" fill="#4ADE9B">Biotech</text>
+<circle cx="813.4" cy="173.5" r="2.8" fill="#4ADE9B"/>
+<text x="824.4" y="179" font-size="16" fill="#EEF3FA">RevOps Stack</text>
+<circle cx="813.4" cy="198.5" r="2.8" fill="#4ADE9B"/>
+<text x="824.4" y="204" font-size="16" fill="#EEF3FA">GTM Engine</text>
+<circle cx="813.4" cy="223.5" r="2.8" fill="#4ADE9B"/>
+<text x="824.4" y="229" font-size="16" fill="#EEF3FA">Channel Build-Out</text>
+</svg>

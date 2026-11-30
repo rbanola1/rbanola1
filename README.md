@@ -38,41 +38,7 @@
 
 ### 🗺 Experience map
 
-```mermaid
-mindmap
-  root((RevOps & GTM))
-    Revenue Operations
-      CRM architecture
-      Lifecycle and lead scoring
-      Forecasting and sales velocity
-      KPI and BI dashboards
-      Data quality and hygiene
-    GTM Strategy
-      ICP and segmentation
-      Outbound plays and sequences
-      Signals and intent
-      Pricing and positioning
-      Product launches
-    Channel Sales
-      Distributors
-      B2B marketplaces
-      Partner programs
-    Systems Integration
-      HubSpot Sales and Service Hub
-      ERP and accounting sync
-      Ecommerce to fulfilment
-      Support ticket automation
-    Finance and P&L
-      Cash flow projections
-      Demand planning
-      Business cases and ROI
-    Industries
-      Biotech and life sciences
-      SaaS and EdTech
-      Healthcare and medtech
-      Manufacturing
-      Infrastructure
-```
+<p align="center"><img src="assets/experience-map.svg" width="100%" alt="Experience map: Revenue Operations, GTM Strategy, Channel Sales, Systems Integration, Finance and P&amp;L, Industries"/></p>
 
 ### 🧭 How the work fits together
 ```mermaid
@@ -106,13 +72,6 @@ flowchart LR
 ### 🎓 Background
 MBA, Business Analytics (STEM) · 8+ years across biotech, SaaS, EdTech, healthcare, manufacturing and infrastructure · [HubSpot Revenue Operations certified](https://app.hubspot.com/academy/achievements/fh840wh9/en/1/rishabh-banola/revenue-operations)
 
-```mermaid
-timeline
-    2016-17 : EdTech SaaS : territory growth, churn reduction
-    2018-21 : Infrastructure and SaaS : $1.2M P&L, 40+ channel partners
-    2021-22 : Pharma : launches, forecasting
-    2023-24 : MBA : medtech strategy, BI
-    2024-now : Biotech : RevOps stack, GTM engine, channel build-out
-```
+<p align="center"><img src="assets/background-timeline.svg" width="100%" alt="Career timeline 2016 to now"/></p>
 
 <p align="center"><sub>Cleveland, OH · <a href="https://portfolio-site-mu-tan-44.vercel.app/">portfolio-site-mu-tan-44.vercel.app</a> · Hiring for RevOps, Commercial Ops or GTM? <a href="mailto:rbanola1@gmail.com">Email me</a> and I will reply with the projects closest to your stack.</sub></p>
