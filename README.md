@@ -16,11 +16,11 @@ Illustrative results from the synthetic projects below. Each links to the full w
 | Lead scoring | Engagement-only score replaced by fit + engagement + intent, back-tested | MQL buy rate 3.3% to 11.2%; ranking power (AUC) 0.58 to 0.73 |
 | CRM data | Marketing-tier cleanup and a clean segment field | Tier 94% full to 58%; classified contacts 55% to 88% |
 | Service desk | Ticketing, phone menu, SLAs, AI triage, loop guardrails | First-response SLA met 29% to 88%; 92% of tickets auto-routed at 99% accuracy |
-| Systems | Six-layer lead-to-cash architecture with a 12-connection register | Deal-won to invoice 7.8 to 4.4 days; order exceptions 19% to 5% |
+| Systems | Six-layer lead-to-cash architecture with a 12-connection register | Deal-won to invoice 7.8 to 4.5 days; order exceptions 19% to 7% |
 | Pricing | Four-method shipping cost analysis with Monte Carlo | All methods agree near $211 a shipment against a $100 charge; zone tiers cut below-cost shipments 55% to 33% |
-| Channel | Distributor scorecard, marketplace feeds, duplicate and discrepancy checks | Channel share planned from 2% to 21% of revenue; every listing verified against the master before launch |
+| Channel | Distributor scorecard, marketplace feeds, duplicate and discrepancy checks | 4 distributors signed in 7 months, 4 marketplaces live; channel share forecast 2% to 21% of revenue |
 | Voice of customer | Capture standard and post-event dashboard across six events | Stem cell summit turned 52% of VOC entries into leads and 15% into deals; webinars 20% and 3% |
-| Pipeline | Stage conversion, ageing, coverage and a CRM-as-a-factory utilisation model | Coverage 2.4x against a 3x target; only 41% of CRM records ever worked, 2% won |
+| Pipeline | Stage conversion, ageing, coverage and a CRM-as-a-factory utilisation model | Coverage 2.1x to 3.2x of quota; records worked 44% to 73%, new customers up a third from the same leads |
 | Events | Full-cost trade show model with repeat, change or drop rule | Best shows return $1.7 to $2.0 gross profit per $1; weakest $0.4 to $0.7 |
 | Data governance | CRM migration with reconciliation, quality score and tested backups | Data-quality score 69% to 92%; 312 silently missing records caught and reloaded |
 | Partners | Onboarding steps, partner scorecard and cross-partner catalog audit | marketplace onboarding about half the time of distributors |
@@ -33,12 +33,12 @@ Illustrative results from the synthetic projects below. Each links to the full w
 ## The company in this portfolio (RB Tech)
 | Item | Value used throughout |
 |---|---|
-| Annual revenue | About $3.8M plan, about $3.2M forecast |
+| Annual revenue | $3.8M plan, $3.9M forecast (ahead of plan) |
 | Catalogue products | About $1.7M a year, low ticket (about $2,000 per order, range $100 to $12,000) |
 | Custom projects | About $2.1M a year, high ticket (about 14 projects at about $150,000, billed as a deposit plus milestones) |
 | Free samples | About 220 a year, no revenue, tracked separately |
 | CRM pipelines | Three separate pipelines: catalogue products, custom projects and free samples |
-| Team and data | 4 reps, about 60,000 CRM contacts, about 1,500 orders and 2,400 support tickets a year |
+| Team and data | 4 reps, about 60,000 CRM contacts, about 1,100 orders (850 catalogue) and 2,400 support tickets a year |
 All data is synthetic, and every project uses these same figures.
 
 ## How I work
