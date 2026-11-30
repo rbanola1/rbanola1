@@ -22,7 +22,7 @@
 | [Signal-based GTM engine](https://github.com/rbanola1/GTM-Strategy/tree/main/01-outbound-gtm-engine) | ICP, fit x intent scoring, routing, paced outbound | 420 opportunities a quarter from 3,000 targeted leads |
 | [Lead scoring redesign](https://github.com/rbanola1/GTM-Strategy/tree/main/02-lead-scoring-redesign) | Fit + engagement + intent score, back-tested | MQL buy rate 3.3% to 11.2% |
 | [Pipeline health: CRM as a factory](https://github.com/rbanola1/RevOps-Portfolio/tree/main/11-pipeline-health-analysis) | Six Sigma DMAIC on the funnel | Coverage 2.1x to 3.2x; new customers up a third |
-| [Channel sales](https://github.com/rbanola1/RevOps-Portfolio/tree/main/04-channel-sales) | Distributor scorecard, one product master, 4 marketplace feeds | 4 distributors in 7 months; share forecast 2% to 21% |
+| [Channel sales](https://github.com/rbanola1/RevOps-Portfolio/tree/main/04-channel-sales) | Distributor scorecard, one master sheet for 4 marketplaces | 3 distributors in 12 months (Japan, Europe); share forecast 2% to 21% |
 | [Budget, forecast and P&L](https://github.com/rbanola1/RevOps-Portfolio/tree/main/08-budget-forecast-pnl) | Driver-based forecast, CRM-to-invoice bridge | Forecast $3.9M vs $3.8M plan |
 | [Lead to cash architecture](https://github.com/rbanola1/RevOps-Portfolio/tree/main/07-commercial-systems-architecture) | Six-layer map, one owner per integration | Deal won to invoice 7.8 to 4.5 days |
 
