@@ -4,6 +4,7 @@
 <p align="center">
   <a href="https://portfolio-site-mu-tan-44.vercel.app/"><img src="https://img.shields.io/badge/Website-2A9D8F?style=for-the-badge" alt="Website"/></a>
   <a href="https://www.linkedin.com/in/rishabh-banola/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://sandbox.co/plays/fit-first-lead-scoring"><img src="https://img.shields.io/badge/★_Featured_on-sandbox.co-F5C451?style=for-the-badge" alt="Featured on sandbox.co"/></a>
   <img src="https://img.shields.io/badge/Open_to-RevOps_·_Commercial_Ops_·_GTM-4ADE9B?style=for-the-badge" alt="Open to roles"/>
 </p>
 
