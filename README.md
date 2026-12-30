@@ -15,7 +15,7 @@
 |:---:|:---:|:---:|:---:|
 | MQL buy rate<br/><sub>from 3.3%, new lead score</sub> | First-response SLA met<br/><sub>from 29%, service desk</sub> | Pipeline coverage<br/><sub>from 2.1x, touch targets</sub> | Deal won to invoice<br/><sub>from 7.8 days, systems</sub> |
 
-<sub>24 projects on synthetic data for a fictional life-science tools company, RB Tech. Methods come from real work; no real customer or company data appears.</sub>
+<sub>24 projects on synthetic data for a fictional life-science tools company, RB Tech. Methods come from real work; no real customer or company data appears. The CRM sync tool uses sample data for a second fictional company, Bellhaven.</sub>
 
 ### ⭐ Featured work
 | Project | What I built | Result |
@@ -26,15 +26,18 @@
 | [Channel sales](https://github.com/rbanola1/RevOps-Portfolio/tree/main/04-channel-sales) | Distributor scorecard, one master sheet for 4 marketplaces | 3 distributors across APAC, Europe and the Americas within 12 months; share forecast 2% to 21% |
 | [Budget, forecast and P&L](https://github.com/rbanola1/RevOps-Portfolio/tree/main/08-budget-forecast-pnl) | Driver-based forecast, CRM-to-invoice bridge | Forecast $3.9M vs $3.8M plan |
 | [Lead to cash architecture](https://github.com/rbanola1/RevOps-Portfolio/tree/main/07-commercial-systems-architecture) | Six-layer map, one owner per integration | Deal won to invoice 7.8 to 4.5 days |
+| [CRM sync tool: Bellhaven](https://github.com/rbanola1/case-studies/tree/main/bellhaven-crm-sync) | Website scraper, address matching, review app with approval before every CRM write | 26 fixes approved; all 35 homes matched to one correct account |
 
 <details>
-<summary><b>See all 24 projects</b></summary>
+<summary><b>See all 25 projects</b></summary>
 
 **[RevOps-Portfolio](https://github.com/rbanola1/RevOps-Portfolio)** · KPI dashboard · CRM cleanup and scoring · Lead gen plan · Channel sales · Shipping cost simulation · Service desk and AI triage · Lead to cash · Budget and P&L · Lead ownership · Voice of customer · Pipeline health · Trade show ROI · CRM migration · Partner onboarding · Territory, quota and pay · RACI and KPI dictionary · ERP rollout · AI prospecting over MCP
 
 **[GTM-Strategy](https://github.com/rbanola1/GTM-Strategy)** · Signal-based GTM engine · Lead scoring · ICP and nurture · Net-new lead pilot · Sequence discipline · GTM tool stack
 
 **[SixSigma_Green_Belt](https://github.com/rbanola1/SixSigma_Green_Belt)** · DMAIC project on US refractory products
+
+**[case-studies](https://github.com/rbanola1/case-studies)** · CRM sync tool for a care home operator
 </details>
 
 ### 🗺 Experience map
